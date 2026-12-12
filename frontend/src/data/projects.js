@@ -13,7 +13,7 @@ export const projects = [
     description:
       "A full-stack work management platform with 25+ REST API endpoints, role-based access for Admin and Member users, and real-time updates. Groq AI generates subtasks automatically.",
     tech: ["React.js", "Node.js", "Express.js", "MongoDB", "Tailwind CSS", "Groq AI", "Socket.io", "JWT"],
-    live: "https://your-tasknova-demo.vercel.app",
+    live: "https://tasknova-eosin.vercel.app",
     github: "https://github.com/SanjivKumarPatel/tasknova",
     image: tasknovaImg,
   },
@@ -24,7 +24,7 @@ export const projects = [
     description:
       "A social media platform with 10+ REST API endpoints for posts, likes, and comments. It uses JWT authentication and ownership-based authorization, and Groq AI helps rewrite posts.",
     tech: ["React.js", "Node.js", "Express.js", "MongoDB", "Tailwind CSS", "Groq AI", "JWT"],
-    live: "https://your-connectify-demo.vercel.app",
+    live: "https://connectify-sage.vercel.app",
     github: "https://github.com/SanjivKumarPatel/connectify",
     image: connectifyImg,
   },
@@ -35,7 +35,7 @@ export const projects = [
     description:
       "A study planning assistant that uses Groq AI to generate structured study plans and the YouTube Data API v3 to find relevant learning resources through REST API calls.",
     tech: ["React.js", "Node.js", "Express.js", "Tailwind CSS", "Groq AI", "YouTube Data API v3", "Axios"],
-    live: "https://your-studymap-demo.vercel.app",
+    live: "https://studymap-ai.vercel.app/",
     github: "https://github.com/SanjivKumarPatel/studymap-ai",
     image: studymapImg,
   },
