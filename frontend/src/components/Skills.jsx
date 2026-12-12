@@ -2,7 +2,7 @@ import { skillGroups } from "../data/skills";
 
 export default function Skills() {
   return (
-    <section id="skills" className="bg-slate-50 py-20">
+    <section id="skills" className="bg-gray-100 py-20">
       <div className="mx-auto max-w-6xl px-6">
         <h2 className="text-3xl font-bold text-slate-900">Skills</h2>
         <p className="mt-3 max-w-2xl text-slate-600">

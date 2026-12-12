@@ -4,7 +4,7 @@ export default function Hero() {
   return (
     <section
       id="home"
-      className="flex min-h-screen items-center bg-gradient-to-b from-indigo-50 to-white pt-20"
+      className="flex min-h-screen items-center bg-gradient-to-b from-indigo-500 to-white pt-20"
     >
       <div className="mx-auto w-full max-w-6xl px-6">
         <p className="mb-3 text-sm font-semibold uppercase tracking-wider text-indigo-600">
