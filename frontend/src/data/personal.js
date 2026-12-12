@@ -14,5 +14,5 @@ export const personal = {
   location: "Kolkata, West Bengal, India",
   github: "https://github.com/SanjivKumarPatel",
   linkedin: "https://linkedin.com/in/sanjiv-kumar-patel-2a2b66308",
-  resume: "/resume.pdf",
+  resume: "/Sanjiv_Resume.pdf",
 };

@@ -2,7 +2,10 @@ import { personal } from "../data/personal";
 
 export default function Hero() {
   return (
-    <section id="home" className="flex min-h-screen items-center bg-gradient-to-b from-indigo-50 to-white pt-20">
+    <section
+      id="home"
+      className="flex min-h-screen items-center bg-gradient-to-b from-indigo-50 to-white pt-20"
+    >
       <div className="mx-auto w-full max-w-6xl px-6">
         <p className="mb-3 text-sm font-semibold uppercase tracking-wider text-indigo-600">
           Hello, I'm
@@ -26,11 +29,12 @@ export default function Hero() {
           </a>
           <a
             href={personal.resume}
-            download
+            download="Sanjiv_Resume.pdf"
             className="rounded-lg border border-slate-300 bg-white px-6 py-3 font-semibold text-slate-700 transition hover:border-indigo-600 hover:text-indigo-600"
           >
             Download Resume
           </a>
+
           <a
             href="#contact"
             className="rounded-lg px-6 py-3 font-semibold text-indigo-600 transition hover:bg-indigo-50"
